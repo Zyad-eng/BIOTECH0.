@@ -4,9 +4,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Material of biotechnology</title>
-    <link rel="stylesheet" href="Zoz.css" />
+    <link rel="stylesheet" href="index.css" />
   </head>
   <body>
+    <!-- <div id="gate" class="gate">
+      <div class="gate-box">
+        <h2>أدخل كلمة المرور للمتابعة</h2>
+        <input
+          id="pw"
+          type="password"
+          placeholder="اكتب كلمة المرور هنا"
+          aria-label="password"
+        />
+        <button id="submit">دخول</button>
+        <p id="msg" class="msg"></p>
+        <p class="small">
+          لو معاك كلمة المرور ادخلها — لو لأ تواصل مع زياد مصطفى
+        </p>
+      </div>
+    </div> -->
     <video class="video" autoplay loop muted>
       <source src="body background.mp4" />
     </video>
@@ -25,11 +41,8 @@
     <section class="hero">
       <h1>كل ما تحتاجه في سنة تالتة بايوتيكنولوجي ... في مكان واحد</h1>
       <p>الفرقة الثالثة | شعبة اللغة الإنجليزية</p>
-      <p>
-        ⚠️ تنويه: هذا الموقع غير رسمي ولا يتبع كلية الزراعة – جامعة المنوفية. تم
-        تصميمه كمشروع برمجي شخصي بواسطة زياد مصطفى ، والغرض منه هو مساعدة طلاب
-        الفرقة الثالثة من خلال جمع المصادر الدراسية في مكان واحد فقط.
-      </p>
+
+      <h2 class="pray">متنساش تصلي على النبي ❤️</h2>
     </section>
 
     <!-- المواد -->
@@ -65,113 +78,6 @@
       </div>
     </main>
 
-    <!-- الجدول -->
-    <section id="schedule" class="schedule">
-      <h2>📅 جدول المحاضرات</h2>
-      <table class="table">
-        <thead>
-          <tr>
-            <th>اليوم</th>
-            <th>الفترة</th>
-            <th>المكان</th>
-            <th>المحاضرات</th>
-          </tr>
-        </thead>
-        <tbody>
-          <!-- الحد -->
-          <tr>
-            <td rowspan="3">الاحد</td>
-            <td>9 - 11</td>
-            <td>معمل الكيمياء</td>
-            <td>كيمياء فسيولوجية (عملي)</td>
-          </tr>
-          <tr>
-            <td>11 - 1</td>
-            <td>قاعة الخشن</td>
-            <td>ريادة الاعمال (عملي)</td>
-          </tr>
-          <tr>
-            <td>1:30 - 3:30</td>
-            <td>معمل النبات</td>
-            <td>التكنولوجيا الحيوية للسموم الميكروبية (عملي)</td>
-          </tr>
-          <!-- الاتنين -->
-          <tr>
-            <td rowspan="3">الإثنين</td>
-            <td>9 - 11</td>
-            <td>معمل الوراثة</td>
-            <td>البصمة الوراثية (عملي)</td>
-          </tr>
-          <tr>
-            <td>11 - 1</td>
-            <td>قاعة سامي عايد 1</td>
-            <td>البصمة الوراثية (نظري)</td>
-          </tr>
-          <tr>
-            <td>1:30 - 3:30</td>
-            <td>قاعة سامي عايد 1</td>
-            <td>الوراثة الجزيئية (نظري)</td>
-          </tr>
-          <!-- التلات -->
-          <tr>
-            <td rowspan="3">الثلاثاء</td>
-            <td>9 - 11</td>
-            <td>قاعة سامي عايد 1</td>
-            <td>(نظري) زراعة الخلايا و الانسجة</td>
-          </tr>
-          <tr>
-            <td>11 - 1</td>
-            <td>قاعة سامي عايد 1</td>
-            <td>ريادة الاعمال (نظري)</td>
-          </tr>
-          <tr>
-            <td>1:30 - 3:30</td>
-            <td>معمل الوراثة</td>
-            <td>الوراثة الجزيئية (عملي)</td>
-          </tr>
-          <!-- الاربع -->
-          <tr>
-            <td rowspan="4">الاربعاء</td>
-            <td>9 - 11</td>
-            <td>قاعة الخشن</td>
-            <td>كيمياء الاجهزة (نظري)</td>
-          </tr>
-          <tr>
-            <td>11 - 1</td>
-            <td>قاعة الخشن</td>
-            <td>ريادة الاعمال (نظري)</td>
-          </tr>
-          <tr>
-            <td>1:30 - 2:30</td>
-            <td>قاعة الخشن</td>
-            <td>تطبيقات الحاسب الالي في التكنولوجيا الحيوية (نظري)</td>
-          </tr>
-          <tr>
-            <td>2:30 - 4:30</td>
-            <td>معمل الحاسب</td>
-            <td>تطبيقات الحاسب الالي في التكنولوجيا الحيوية (عملي)</td>
-          </tr>
-          <!-- الخميس -->
-          <tr>
-            <td rowspan="3">الخميس</td>
-            <td>9 - 11</td>
-            <td>قاعة سامي عايد 1</td>
-            <td>التكنولوجيا الحيوية للسموم (عملي)</td>
-          </tr>
-          <tr>
-            <td>11 - 1</td>
-            <td>معمل الوراثة</td>
-            <td>زراعة الخلايا و الانسجة (عملي)</td>
-          </tr>
-          <tr>
-            <td>1:30 - 3:30</td>
-            <td>معمل الكيمياء</td>
-            <td>كيمياء الاجهزة (عملي)</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
     <!--قنوات يوتيوب مهمة-->
     <h2 class="h2-channels">قنوات يوتيوب مهمة</h2>
     <section class="channels" id="channels">
@@ -188,13 +94,57 @@
 
     <!-- نصائح -->
     <section id="tips" class="tips">
-      <h2>💡 نصيحة دراسية اليوم</h2>
-      <p>ذاكر ساعة بتركيز أحسن من ٣ ساعات بدون تركيز!</p>
+      <h2>الحديث الأسبوعى</h2>
+      <p>
+        قال رسول االله صلى الله عليه وسلم مَثَلُ الذي يَذْكُرُ رَبَّهُ والذي لا
+        يَذْكُرُ رَبَّهُ، مَثَلُ الحَيِّ والمَيِّتِ.
+      </p>
     </section>
 
     <!-- الفوتر -->
     <footer>
       <p>© 2025 جميع الحقوق محفوظة | Developed by Zyad Mostafa</p>
     </footer>
+    <!-- <script>
+      /* كلمة المرور */
+      (function () {
+        const CORRECT = "zyad mostafa"; // ← غيرها للكلمة اللي انت عايزها
+        const gate = document.getElementById("gate");
+        const site = document.getElementById("site");
+        const input = document.getElementById("pw");
+        const btn = document.getElementById("submit");
+        const msg = document.getElementById("msg");
+
+        function unlock() {
+          const v = input.value;
+          if (!v) {
+            msg.textContent = "اكتب كلمة المرور";
+            return;
+          }
+          if (v === CORRECT) {
+            gate.style.display = "none";
+            site.removeAttribute("aria-hidden");
+            try {
+              sessionStorage.setItem("site-unlocked", "1");
+            } catch (e) {}
+          } else {
+            msg.textContent = "كلمة المرور خاطئة";
+            input.value = "";
+          }
+        }
+
+        btn.addEventListener("click", unlock);
+        input.addEventListener("keydown", function (e) {
+          if (e.key === "Enter") unlock();
+        });
+
+        try {
+          if (sessionStorage.getItem("site-unlocked") === "1") {
+            gate.style.display = "none";
+            site.removeAttribute("aria-hidden");
+          }
+        } catch (e) {}
+      })();
+    </script> -->
   </body>
 </html>
